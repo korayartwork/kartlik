@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kartlık · Ders Panosu</title>
+<html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kartlık · Ders Panosu</title><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cpath%20fill%3D%22%23f8efdf%22%20d%3D%22M17%205h31a8%208%200%200%201%208%208v35H17V5Z%22%2F%3E%3Cpath%20fill%3D%22%23ff6c5f%22%20d%3D%22M17%205H15a8%208%200%200%200-8%208v43a12%2012%200%200%201%2010-8h1V5Z%22%2F%3E%3Cpath%20fill%3D%22%23f8efdf%22%20d%3D%22M18%2050h36a6%206%200%200%201-4%2010H18a5%205%200%200%201%200-10Z%22%2F%3E%3Cpath%20d%3D%22M27%2020h18%22%20stroke%3D%22%23121212%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E">
 <style>
 [hidden]{display:none!important}
 body#kartlik{--page:#121212;--surface:#191919;--text:#eee;--button:#242424;--answer:#252525;--on-accent:#201313;--secondary:#d3d3d3;color-scheme:dark;font:16px Helvetica,Arial,sans-serif;color:var(--text);background:var(--page);--line:#393939;--muted:#b2b2b2;--accent:#ff8178}*{box-sizing:border-box}body{margin:0;min-height:100vh}button,input,select,textarea{font:inherit}button{cursor:pointer;color:inherit;background:var(--button);border:1px solid var(--line);border-radius:6px;padding:10px 14px;min-height:44px}button:hover{border-color:#888}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:3px}html,body,main{background:var(--page);color:var(--text)}header{background:var(--surface);color:var(--text);border-bottom:1px solid var(--line)}header div,main{max-width:1380px;margin:auto;padding:16px clamp(18px,5vw,70px)}header div,.heading,.tools,nav,.actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header div{justify-content:space-between}.logo{font-size:24px;letter-spacing:-.05em}.logo span,.eyebrow{color:var(--accent)}small,footer{color:var(--muted);font-size:14px}main{padding-top:36px}.heading{justify-content:space-between;align-items:end;margin-bottom:26px}.eyebrow{font-size:14px;font-weight:bold;margin:0}h1{font-size:clamp(38px,7vw,76px);letter-spacing:-.065em;line-height:1;margin:8px 0}h2{margin:12px 0;font-size:24px}p{line-height:1.5}.heading p:last-child{margin:8px 0;color:var(--muted)}nav{margin-bottom:24px;border-bottom:1px solid var(--line);padding-bottom:12px}nav button[aria-selected=true],.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent);font-weight:700}.tools{margin:14px 0 22px}.tools input{flex:2 1 200px}.tools select{flex:1 1 150px}input,select,textarea{width:100%;border:1px solid var(--line);border-radius:6px;color:var(--text);background:var(--surface);padding:12px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(245px,100%),1fr));gap:14px;align-items:stretch}.grid.list{grid-template-columns:1fr}.tile,.paper{border:1px solid var(--line);border-radius:8px;background:var(--surface);padding:20px}.tile{color:var(--text);text-align:left;min-height:210px;display:flex;flex-direction:column;align-items:stretch;overflow-wrap:anywhere}.tile b{font-size:20px;margin:12px 0}.tile .excerpt{font-size:15px;line-height:1.5;color:var(--secondary);white-space:pre-line;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}.tile small{margin-top:auto;padding-top:15px}.new{border-style:dashed;align-items:center;justify-content:center;color:var(--accent);background:transparent}.new strong{font-size:30px}.list .tile{min-height:0}.paper{max-width:720px}.answer,.comparison div{padding:16px;background:var(--answer);border-radius:6px;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.5}.comparison{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}.tag{font-size:14px;color:var(--accent)}dialog{width:min(620px,calc(100vw - 28px));border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--text);padding:22px}dialog::backdrop{background:#000b}label{display:block;margin:12px 0}label input,label select,label textarea{margin-top:6px}.paper img,dialog img{max-width:100%;max-height:360px;object-fit:contain;margin-top:12px}footer{margin-top:30px;padding-bottom:20px}.actions{margin:14px 0}#detailBody>button{margin-top:16px}@media(max-width:520px){.grid{grid-template-columns:1fr}.tile{min-height:0}.new{min-height:80px}.heading{align-items:start}header small{display:none}}
@@ -39,7 +39,7 @@ body#kartlik[data-kartlik-theme="blue"]{--page:#101b2d;--surface:#172740;--text:
 .rich-content ol{list-style:none;counter-reset:entry;padding-inline-start:1.8em}
 .rich-content ol>li{counter-increment:entry;position:relative}
 .rich-content ol>li::before{content:counter(entry) ")";position:absolute;right:calc(100% + .35em)}
-@media(max-width:520px){.rich-content .columns,.rich-content .columns.three{grid-template-columns:1fr}}
+
 
 #editor{width:min(1040px,calc(100vw - 24px));max-height:calc(100dvh - 24px)}
 #richEditor{font-size:17px;line-height:1.55}
@@ -106,6 +106,28 @@ header .header-settings{margin:0;padding:0;justify-content:flex-end}
 .capacity-meter{margin:16px 0}
 .capacity-meter progress{display:block;width:100%;height:14px;margin:6px 0;accent-color:var(--accent)}
 .capacity-meter small{display:block}
+
+#detail[open]{display:flex;flex-direction:column;overflow:hidden;padding:0}
+#detail .detail-nav,.detail-bottom{position:static;flex:none;width:100%;max-width:none;margin:0;padding:8px clamp(10px,4vw,48px);background:var(--surface)}
+.detail-bottom{display:flex;justify-content:flex-end;gap:8px;border-top:1px solid var(--line);padding-bottom:max(8px,env(safe-area-inset-bottom))}
+#detailScroll{flex:1;min-height:0;overflow:auto;padding:0 clamp(12px,4vw,48px)}
+#detailBody{--card-scale:1}
+#detailBody h3{font-size:calc(clamp(23px,5vw,46px) * var(--card-scale))}
+#detailBody .answer,#detailBody .comparison{font-size:calc(clamp(17px,2.6vw,26px) * var(--card-scale))}
+#detailBody .answer,#detailBody .comparison,#detailBody h3,.tile,.rich-content{word-break:normal;overflow-wrap:normal;hyphens:none}
+#detailBody .answer,#detailBody .comparison{overflow-x:auto}
+.rich-content .columns{min-width:320px}
+.rich-content .columns.three{min-width:480px}
+.rich-content table{min-width:320px}
+#richEditor{overflow-x:auto}
+.card-info{padding:12px;background:var(--answer);border-radius:8px}
+.card-info p{margin:4px 0}
+.card-export{padding:16px;background:var(--surface);color:var(--text)}
+.card-export-button{display:inline-grid;place-items:center;width:44px;padding:0}.card-export-button svg{width:23px;height:23px}
+
+#session .study-question{font-size:calc(clamp(23px,5vw,46px) * var(--study-scale,1))}
+#session .answer,#session .comparison{font-size:calc(clamp(17px,2.6vw,26px) * var(--study-scale,1));overflow-x:auto}
+#editorUndo:disabled{opacity:.45;cursor:default}
 </style>
 <body id="kartlik" data-kartlik-theme="dark">
 <header><div><strong class="logo">Kartlık<span>.</span></strong><div class="header-settings"><label class="theme">Tema <select id="theme"><option value="dark" selected>Koyu</option><option value="light">Açık</option><option value="blue">Mavi</option></select></label><button id="logout" hidden>Çıkış yap</button><button id="settingsButton" type="button">Ayarlar</button></div></div></header>
@@ -119,7 +141,7 @@ header .header-settings{margin:0;padding:0;justify-content:flex-end}
 <details class="backup-tools"><summary>Yedekleme</summary><div class="actions"><button id="downloadBackup">Yedeği indir</button><button id="loadBackup">Yedeği geri yükle</button></div><p id="backupStatus" role="status"></p></details>
 <footer id="notice">Bulut bağlantısı hazırlanıyor.</footer>
 </main>
-<dialog id="detail" aria-labelledby="detailTitle"><div class="detail-nav"><button id="closeDetail">Kapat</button><button id="previousCard" aria-label="Önceki kart">←</button><span id="cardPosition" aria-live="polite"></span><button id="nextCard" aria-label="Sonraki kart">→</button></div><div id="detailBody"></div></dialog>
+<dialog id="detail" aria-labelledby="detailTitle"><div class="detail-nav"><button id="closeDetail">Kapat</button><span id="cardPosition" aria-live="polite"></span><button id="zoomOut" aria-label="Uzaklaştır">−</button><button id="zoomIn" aria-label="Yakınlaştır">+</button><button id="cardInfoButton" aria-label="Kart detayları" aria-expanded="false">⋮</button></div><div id="detailScroll"><div id="detailBody"></div></div><div class="detail-bottom"><button id="previousCard" aria-label="Önceki kart">←</button><button id="nextCard" aria-label="Sonraki kart">→</button></div></dialog>
 <dialog id="deleteDialog" aria-labelledby="deleteTitle" aria-describedby="deleteQuestion">
 <h2 id="deleteTitle">Kartı silmek istediğinize emin misiniz?</h2>
 <p id="deleteQuestion"></p>
@@ -132,6 +154,7 @@ header .header-settings{margin:0;padding:0;justify-content:flex-end}
 <label><span id="frontLabel">Başlık</span><input name="question" required maxlength="400"></label>
 <span id="backLabel">Kart içeriği</span>
 <div id="formatBar" class="format-bar" role="group" aria-label="Yazı biçimlendirme">
+<button type="button" id="editorUndo" class="undo-rating" aria-label="Geri al" title="Geri al" disabled></button>
 <button type="button" data-format="h1" title="/h1 + Enter veya boşluk">Başlık 1</button>
 <button type="button" data-format="h2" title="/h2 + Enter veya boşluk">Başlık 2</button>
 <button type="button" data-format="h3" title="/h3 + Enter veya boşluk">Başlık 3</button>
@@ -160,6 +183,7 @@ header .header-settings{margin:0;padding:0;justify-content:flex-end}
 <small>Çubuklar bu hesapta açılan Kartlık arşivinin boyutunu Free kotalarıyla karşılaştırır. Projenin gerçek kota kullanımı ve eski yüklemeler için Supabase Usage ekranına bak.</small>
 </section></dialog>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js" defer></script>
 <script>
 const $ = id => document.getElementById(id)
 const themePicker = $('theme')
@@ -192,10 +216,13 @@ state.cards=state.cards.map((card,index)=>({...card,addedOrder:card.addedOrder??
 let favoritesOnly=false
 function prependCards(cards){
  const highest=state.cards.reduce((max,card)=>Math.max(max,card.addedOrder??0),0)
- return [...cards.map((card,index)=>({...card,addedOrder:highest+cards.length-index})),...state.cards]
+ return [...cards.map((card,index)=>({...card,createdAt:card.createdAt??Date.now(),addedOrder:highest+cards.length-index})),...state.cards]
 }
 function newestFirst(a,b){
  return (b.addedOrder??0)-(a.addedOrder??0)
+}
+function subjectLabel(subject){
+ return subject+' ('+state.cards.filter(card=>card.subject===subject).length+' kart)'
 }
 function studyQueue(subject){
  const cards=subject?state.cards.filter(card=>card.subject===subject):[...state.cards].sort(newestFirst)
@@ -290,7 +317,7 @@ function render(){
  $('start').textContent=studyPending(state.study) ? 'Kaldığın yerden devam et' : 'Çalışma seti oluştur'
  const old=$('subject').value
  const subjects=[...new Set(state.cards.map(card=>card.subject))].sort((a,b)=>a.localeCompare(b,'tr'))
- $('subject').replaceChildren(new Option('Tüm dersler',''),...subjects.map(s=>new Option(s,s)))
+ $('subject').replaceChildren(new Option('Tüm dersler ('+state.cards.length+' kart)',''),...subjects.map(s=>new Option(subjectLabel(s),s)))
  if(subjects.includes(old)) $('subject').value=old
  renderCards()
  if(!$('review').hidden) renderSession()
@@ -393,18 +420,81 @@ function openCard(card){
  renderDetail()
  $('detail').showModal()
 }
+let cardZoom=1
+function changeCardZoom(step){
+ cardZoom=Math.max(.65,Math.min(1.7,Math.round((cardZoom+step)*100)/100))
+ $('detailBody').style.setProperty('--card-scale',cardZoom)
+ $('zoomOut').disabled=cardZoom<=.65
+ $('zoomIn').disabled=cardZoom>=1.7
+}
+$('zoomOut').onclick=()=>changeCardZoom(-.15)
+$('zoomIn').onclick=()=>changeCardZoom(.15)
+function renderCardInfo(card){
+ const info=el('div','','card-info')
+ info.hidden=true
+ const date=value=>Number.isFinite(value)?new Intl.DateTimeFormat('tr-TR',{dateStyle:'medium',timeStyle:'short'}).format(value):'Kayıt yok'
+ const history=state.history??[]
+ info.append(el('p','Oluşturulma: '+date(card.createdAt)),el('p','Son değişiklik: '+date(card.updatedAt??card.createdAt)),
+   el('p','Kart tekrarı: '+history.filter(entry=>entry.id===card.id).length),
+   el('p',card.subject+' setindeki toplam tekrar: '+history.filter(entry=>entry.subject===card.subject).length))
+ $('cardInfoButton').setAttribute('aria-expanded','false')
+ $('cardInfoButton').onclick=()=>{
+   info.hidden=!info.hidden
+   $('cardInfoButton').setAttribute('aria-expanded',String(!info.hidden))
+ }
+ return info
+}
+async function exportCard(content,card,control){
+ control.disabled=true
+ const output=el('p','','tag')
+ output.setAttribute('role','status')
+ control.after(output)
+ try{
+   if(!window.html2canvas) throw Error('Görsel aracı yüklenemedi. Bağlantını kontrol et.')
+   output.textContent='Görsel hazırlanıyor…'
+   await Promise.all([...content.querySelectorAll('img')].map(img=>img.decode().catch(()=>{})))
+   const canvas=await window.html2canvas(content,{scale:2,logging:false,onclone:(_,copy)=>{
+     copy.style.setProperty('--card-scale','1')
+     copy.style.width=Math.max(680,content.clientWidth)+'px'
+     copy.style.fontSize='20px'
+     for(const answer of copy.querySelectorAll('.answer,.comparison')) answer.style.fontSize='22px'
+     for(const columns of copy.querySelectorAll('.columns')){
+       columns.style.display='flex'
+       for(const cell of columns.children) cell.style.flex='1 1 0'
+     }
+   }})
+   const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/png'))
+   if(!blob) throw Error('PNG oluşturulamadı.')
+   const url=URL.createObjectURL(blob)
+   const link=el('a','PNG’yi indir')
+   link.href=url
+   link.download=(card.question.replace(/[^\p{L}\p{N} -]/gu,'').trim().slice(0,80)||'Kartlik')+'.png'
+   output.replaceChildren(link)
+   link.click()
+   setTimeout(()=>{URL.revokeObjectURL(url);output.remove()},120000)
+ }catch(error){output.textContent=error.message||'Görsel oluşturulamadı.'}
+ finally{control.disabled=false}
+}
 function renderDetail(){
  const card=visibleCards[detailIndex]
  const title=el('h3',card.question)
  title.id='detailTitle'
- $('detailBody').replaceChildren(el('p',card.subject,'tag'),title,cardBody(card))
+ const content=el('div','','card-export')
+ content.append(el('p',card.subject,'tag'),title,cardBody(card))
+ $('detailBody').replaceChildren(renderCardInfo(card),content)
+ changeCardZoom(0)
+ const download=button('',()=>exportCard(content,card,download),'card-export-button')
+ download.title='Kartı PNG olarak indir'
+ download.setAttribute('aria-label',download.title)
+ download.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 15V3m-4 4 4-4 4 4M8 10H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7a2 2 0 0 0-2-2h-2"/></svg>'
  const actions=el('div','','actions')
  actions.append(starButton(card,'detail-star'),button('Düzenle',()=>{$('detail').close();openEditor(card)}),button('Kartı sil',()=>confirmCardDeletion(card),'delete-card'))
+ actions.append(download)
  $('detailBody').append(actions)
  $('previousCard').disabled=detailIndex===0
  $('nextCard').disabled=detailIndex===visibleCards.length-1
  $('cardPosition').textContent=(detailIndex+1)+' / '+visibleCards.length
- $('detail').scrollTop=0
+ $('detailScroll').scrollTop=0
 }
 let pendingDeletion=null
 function confirmCardDeletion(card){
@@ -635,7 +725,7 @@ function renderHistory(){
 function renderStudySetup(container){
  const subject=el('select')
  const subjects=[...new Set(state.cards.map(card=>card.subject))].sort((a,b)=>a.localeCompare(b,'tr'))
- subject.append(new Option('Tümü',''),...subjects.map(name=>new Option(name,name)))
+ subject.append(new Option('Tümü ('+state.cards.length+' kart)',''),...subjects.map(name=>new Option(subjectLabel(name),name)))
  const label=el('label','Ders')
  label.append(subject)
  const start=button('Çalışmaya başla',()=>{
@@ -669,6 +759,21 @@ function renderStudySetup(container){
  }
  container.append(list)
 }
+let studyZoom=1
+function addStudyZoom(controls){
+ const out=button('−',()=>update(-.15))
+ const inside=button('+',()=>update(.15))
+ out.setAttribute('aria-label','Çalışma kartını uzaklaştır')
+ inside.setAttribute('aria-label','Çalışma kartını yakınlaştır')
+ function update(step){
+   studyZoom=Math.max(.65,Math.min(1.7,Math.round((studyZoom+step)*100)/100))
+   $('session').style.setProperty('--study-scale',studyZoom)
+   out.disabled=studyZoom<=.65
+   inside.disabled=studyZoom>=1.7
+ }
+ update(0)
+ controls.append(out,inside)
+}
 function renderSession(){
  const study=state.study
  const container=$('session')
@@ -678,11 +783,12 @@ function renderSession(){
  const controls=el('div','','actions')
  if(state.undo && state.cards.some(card=>card.id===state.undo.id)){
    const undo=button('',undoRating,'undo-rating')
-   undo.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 4.5 2.5 9 9 13.5Z" fill="currentColor"/><path d="M8 9h11v9" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+   undo.innerHTML=undoIcon
    undo.title='Son işaretlemeyi geri al'
    undo.setAttribute('aria-label',undo.title)
    controls.append(undo)
  }
+ if(study.queue.length) addStudyZoom(controls)
  controls.append(button('Çıkış',pauseStudy))
  meta.append(el('p',study.label+' · '+study.round+'. tur','tag'),controls)
  container.append(meta)
@@ -706,7 +812,7 @@ function renderSession(){
  const position=study.answers.length+1
  const cardMeta=el('div','','study-meta')
  cardMeta.append(el('p',position+' / '+(study.answers.length+study.queue.length)+' · '+current.subject,'tag'),starButton(current,'study-star'))
- container.append(cardMeta,el('h3',current.question))
+ container.append(cardMeta,el('h3',current.question,'study-question'))
  if(current.faces!=='single'&&!study.revealed){
    container.append(button('Cevabı göster',()=>{
      if(saveStudy({...study,revealed:true})) container.querySelector('.actions button')?.focus()
@@ -738,8 +844,25 @@ function renderSession(){
 }
 const richEditor=$('richEditor')
 const imageInput=$('inlineImage')
-const allowedTags=new Set(['div','p','br','h1','h2','h3','b','strong','u','mark','ul','ol','li','hr','table','thead','tbody','tr','th','td','img'])
+const allowedTags=new Set(['div','p','br','h1','h2','h3','b','strong','em','u','mark','ul','ol','li','hr','table','thead','tbody','tr','th','td','img'])
 let editorRange=null
+const undoIcon='<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 4.5 2.5 9 9 13.5Z" fill="currentColor"/><path d="M8 9h11v9" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+$('editorUndo').innerHTML=undoIcon
+const editorUndoStack=[]
+function rememberEditor(){
+ const html=richEditor.innerHTML
+ if(editorUndoStack.at(-1)!==html) editorUndoStack.push(html)
+ if(editorUndoStack.length>30) editorUndoStack.shift()
+ $('editorUndo').disabled=false
+}
+$('editorUndo').onclick=()=>{
+ if(!editorUndoStack.length) return
+ richEditor.innerHTML=editorUndoStack.pop()
+ prepareColumns(richEditor)
+ editorRange=null
+ restoreEditorSelection()
+ $('editorUndo').disabled=!editorUndoStack.length
+}
 let loadingImage=false
 const highlightButton=$('formatBar').querySelector('[data-format="highlight"]')
 let highlightEnabled=false
@@ -790,6 +913,8 @@ function cleanRich(html){
    if(node.nodeType===3){parent.append(document.createTextNode(node.textContent));return}
    if(node.nodeType!==1) return
    let tag=node.localName
+   if(/^h[4-6]$/.test(tag)) tag='h3'
+   if(tag==='i'||tag==='em') tag='em'
    if(tag==='span' && /underline/.test(node.style.textDecoration)) tag='u'
    if(tag==='span' && /^(bold|[7-9]00)$/.test(node.style.fontWeight)) tag='strong'
    if(['script','style','iframe','object'].includes(tag)) return
@@ -803,6 +928,12 @@ function cleanRich(html){
    if(tag==='span') output.className='plain-ink'
    if(tag==='div' && node.classList.contains('columns')){
      output.className=node.classList.contains('three')?'columns three':'columns'
+   }
+   if(tag==='td'||tag==='th'){
+     for(const name of ['colspan','rowspan']){
+       const value=Number(node.getAttribute(name))
+       if(Number.isInteger(value)&&value>1&&value<=50) output.setAttribute(name,value)
+     }
    }
    if(tag==='img'){
      const src=node.getAttribute('src')||''
@@ -847,14 +978,43 @@ function insertStyledText(text){
  return document.execCommand('insertHTML',false,run.outerHTML)
 }
 richEditor.addEventListener('beforeinput',event=>{
+ if(!event.isComposing && !event.inputType.startsWith('history')) rememberEditor()
  if(event.inputType==='insertText' && !event.isComposing && event.cancelable && event.data && insertStyledText(event.data)){
    event.preventDefault()
  }
 })
+function plainTextBlocks(text){
+ const result=el('div')
+ let list=null
+ for(const line of text.split(/\r?\n/)){
+   const heading=/^\s*(#{1,3})\s+(.+)$/.exec(line)
+   const item=/^\s*(?:([-*•])|(\d+[.)]))\s+(.+)$/.exec(line)
+   if(item){
+     const tag=item[1]?'ul':'ol'
+     if(!list||list.localName!==tag){list=el(tag);result.append(list)}
+     list.append(el('li',item[3]))
+     continue
+   }
+   list=null
+   const block=heading?el('h'+heading[1].length,heading[2]):el('p',line)
+   if(!line) block.append(el('br'))
+   result.append(block)
+ }
+ return result
+}
 richEditor.addEventListener('paste',event=>{
  event.preventDefault()
  const text=event.clipboardData.getData('text/plain')
- if(!insertStyledText(text)) document.execCommand('insertText',false,text)
+ const html=event.clipboardData.getData('text/html')
+ const rich=html?cleanRich(html):null
+ const structured=/^\s*(?:#{1,3}\s|[-*•]\s|\d+[.)]\s)/m.test(text)
+ const formatted=rich?.querySelector('h1,h2,h3,ul,ol,table')?rich:
+   structured||!rich?plainTextBlocks(text):rich
+ rememberEditor()
+ if(formatted.querySelector('h1,h2,h3,ul,ol,table,p,div,strong,b,u,img,br')){
+   document.execCommand('insertHTML',false,formatted.innerHTML)
+   prepareColumns(richEditor)
+ } else if(!insertStyledText(text)) document.execCommand('insertText',false,text)
 })
 richEditor.addEventListener('keydown',event=>{
  if(event.isComposing || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return
@@ -875,6 +1035,7 @@ richEditor.addEventListener('keydown',event=>{
  }[marker]
  if(list){
    event.preventDefault()
+   rememberEditor()
    selection.removeAllRanges()
    selection.addRange(prefix)
    document.execCommand('delete')
@@ -884,6 +1045,7 @@ richEditor.addEventListener('keydown',event=>{
  const command=/^\/(h[1-3])$/.exec(marker)
  if(!command) return
  event.preventDefault()
+ rememberEditor()
  document.execCommand('formatBlock',false,command[1])
  // Use the resulting heading to keep deletion inside its new block.
  const current=window.getSelection()
@@ -908,6 +1070,7 @@ $('formatBar').addEventListener('click',event=>{
  if(!action || loadingImage) return
  if(action==='image'){imageInput.click();return}
  restoreEditorSelection()
+ rememberEditor()
  document.execCommand('styleWithCSS',false,false)
  if(/^h[1-3]$/.test(action)){
    document.execCommand('formatBlock',false,action)
@@ -950,6 +1113,7 @@ imageInput.onchange=async ()=>{
    image.src=src
    image.alt=file.name
    restoreEditorSelection(range)
+   rememberEditor()
    document.execCommand('insertHTML',false,image.outerHTML+'<p><br></p>')
    $('editError').textContent=''
  } catch {
@@ -966,6 +1130,8 @@ function openEditor(card=null,subject=''){
  $('editError').textContent=''
  $('editTitle').textContent=card?'Kartı düzenle':'Kart ekle'
  editorRange=null
+ editorUndoStack.length=0
+ $('editorUndo').disabled=true
  richEditor.replaceChildren()
  if(card){
    for(const field of ['subject','question']) form.elements[field].value=card[field]
@@ -999,7 +1165,7 @@ $('editForm').onsubmit=event=>{
  if(loadingImage) return
  const data=new FormData(event.currentTarget)
  const content=cleanRich(richEditor.innerHTML)
- const card={...editing,id:editing?.id||newId(),due:editing?.due||0,faces:data.get('faces'),richAnswer:content.innerHTML}
+ const card={...editing,updatedAt:Date.now(),id:editing?.id||newId(),due:editing?.due||0,faces:data.get('faces'),richAnswer:content.innerHTML}
  for(const field of ['subject','question']) card[field]=data.get(field).trim()
  card.answer=richEditor.innerText.trim()
  if(!card.subject||!card.question||(!card.answer&&!content.querySelector('img'))){
